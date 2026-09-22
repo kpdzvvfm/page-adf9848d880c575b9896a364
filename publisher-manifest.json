@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9da7fc98dbcc65e8e2f5f169",
+  "owner": "kpdzvvfm",
+  "repo": "page-adf9848d880c575b9896a364",
+  "title": "57s云加速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "adf9848d880c575b9896a364",
+      "a": "57s云加速",
+      "b": "2027官方最新地址导航",
+      "entity": "57s云加速",
+      "brand": "57s云加速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5cfbacd23c2a6c87fc5cc483224be8a4357a9c373905b805f921a0c5616b8062",
+      "content": {
+        "primary_entity": "57s云加速",
+        "keyword1": "57s云加速",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，Windows、macOS、Android、iOS 与路由器各有适配版本。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好设备与套餐后即可开始配置订阅。",
+          "AI_CLOSING_TITLE": "开始使用 57s云加速",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付 ¥15 起，年付更划算。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB、支持 20 台设备，适合多人协作。用户可按设备数量与流量需求挑选套餐，再依客户端文档完成订阅导入。",
+          "AI_FEATURES_INTRO": "从套餐、设备与周期三个角度快速了解 57s云加速的订阅方式。",
+          "AI_FEATURES_TITLE": "特点一览",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备数挑选即可。",
+          "AI_FEATURE_TEXT_2": "月付灵活，年付更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线优化，团队版提供 VIP 高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "按设备选套餐",
+          "AI_FEATURE_TITLE_2": "订阅周期灵活",
+          "AI_FEATURE_TITLE_3": "高端线路可选",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到订阅配置的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "57s云加速提供多档海外网络加速订阅，覆盖基础版、旗舰版与团队版，用户可依据设备数量、月流量与线路需求选择合适方案，并通过对应客户端导入订阅后使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，按设备与流量选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "设备数 3 至 20 台灵活选",
+          "AI_HIGHLIGHT_3": "年付方案更省费用",
+          "AI_PLANS_INTRO": "对比月流量、设备数与线路配置，按实际需要选择基础版、旗舰版或团队版。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按常用设备数量与每月流量挑选基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "确认设备系统、在线数量与订阅周期是否符合所选套餐范围。",
+          "AI_STEP_TEXT_3": "参照对应客户端说明导入订阅，即可在设备上使用加速服务。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "57s云加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版怎么选？",
+          "AI_FAQ_ANSWER_1": "主要看设备数量和流量。3台设备且月用100GB以内选基础版；5台设备或需要IPLC专线优化选旗舰版。",
+          "AI_FAQ_QUESTION_2": "一个订阅可以几台设备同时用？",
+          "AI_FAQ_ANSWER_2": "基础版3台、旗舰版5台、团队版20台设备同时在线，多设备使用需选择对应档位。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付比月付更省。基础版年付150元，旗舰版年付350元，团队版年付850元，权益按所选档位提供。",
+          "AI_FAQ_QUESTION_4": "客户端在哪里获取？",
+          "AI_FAQ_ANSWER_4": "按设备系统选择对应客户端，Windows、macOS、iOS、Android等常见平台可参照配置文档导入订阅。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供每月1000GB流量、20台设备在线和VIP高带宽节点，适合多人协作或设备较多的使用场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fqkmqmf.cn",
+    "host": "fqkmqmf.cn"
+  },
+  "file_hashes": {
+    "index.html": "2da58bea4d359eb62be74a12c6bd480b46249c067def6c42f3e7da693a5cab20",
+    "sitemap.xml": "416c326affb2218f83c860ef2a0733575f143f7f085566bdc92f9cfe92279697",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "7bcc7877c84c212a96e87a223e613eb4d3ff9c89d7ad655c70f92681a6d4efca",
+    "robots.txt": "f4a5d7178324fad5354e2e39e099c9de43a7b3e9deaab9085363daef0bf9a1b8",
+    "3b2d8ca6f8c25d4ce6757aeb9a5dd82e.txt": "c32da68782a68de7f82bd97054df0b0848414158c97c1c6956df45ddcc7a07a8"
+  },
+  "revision": "9ecbb4bc22fdd015caef9eb02842e5f802d970b2b20fd5ec1f6961a790784687"
+}
